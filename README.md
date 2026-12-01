@@ -1,4 +1,4 @@
-# JavaFlows
+# JavaFlaws
 
 ## Using fine-tuned Mistral and DeepSeek models to detect flaws in Java code and produce refactored versions of the code.
 
